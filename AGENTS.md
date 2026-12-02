@@ -2,8 +2,8 @@
 
 Offline Android reader (Flutter). Read [README.md](README.md), then PLAN.md, DESIGN.md and
 READING.md before changing behavior. Use the reading profile in reader-defaults.json.
-If a git-ignored `private/` folder exists, it holds the owner's handover and release logs:
-read `private/HANDOFF.md` first and record tested behavior and open limitations there.
+If a git-ignored `.private/` folder exists, it holds the owner's handover and release logs:
+read `.private/HANDOFF.md` first and record tested behavior and open limitations there.
 
 - EPUB, PDF, CBR and CBZ are in scope. No TTS, cloud account or server requirement.
 - The app is the Flutter project in `mobile/` (Android + iOS, app ID `app.quill.reader`;

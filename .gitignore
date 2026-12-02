@@ -20,3 +20,12 @@ __pycache__/
 
 .orbit-coordination/
 .kotlin/
+
+# Owner-only material: never commit
+.private/
+CLAUDE.local.md
+*.p12
+*.pem
+key.properties
+evidence/
+screenshots/
